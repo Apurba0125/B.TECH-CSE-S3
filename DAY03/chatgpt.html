@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Elegant Contact Form</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            padding: 20px;
+        }
+
+        .form-container {
+            width: 100%;
+            max-width: 700px;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(15px);
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+            color: #fff;
+        }
+
+        .form-container h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-weight: 600;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+
+        input,
+        select,
+        textarea {
+            padding: 12px;
+            border-radius: 8px;
+            border: none;
+            outline: none;
+            font-size: 14px;
+            transition: 0.3s ease;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            box-shadow: 0 0 8px #fff;
+        }
+
+        textarea {
+            resize: none;
+        }
+
+        .radio-group {
+            display: flex;
+            gap: 15px;
+        }
+
+        .radio-group input {
+            margin-right: 5px;
+        }
+
+        .button-group {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 12px 25px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            font-size: 15px;
+            font-weight: 500;
+            transition: 0.3s ease;
+        }
+
+        .submit-btn {
+            background: #00c9a7;
+            color: white;
+        }
+
+        .submit-btn:hover {
+            background: #00b294;
+            transform: scale(1.05);
+        }
+
+        .reset-btn {
+            background: #ff4d6d;
+            color: white;
+        }
+
+        .reset-btn:hover {
+            background: #e63950;
+            transform: scale(1.05);
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .form-container {
+                padding: 25px;
+            }
+
+            .button-group {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            button {
+                width: 100%;
+            }
+
+            .radio-group {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="form-container">
+        <h2>Contact Information</h2>
+
+        <form action="apu.html" method="post" enctype="multipart/form-data">
+
+            <div class="form-group">
+                <label>First Name</label>
+                <input type="text" name="fname" placeholder="Enter your First Name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Second Name</label>
+                <input type="text" name="sname" placeholder="Enter your Second Name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Email Id</label>
+                <input type="email" name="emailid" placeholder="Enter your Email" required>
+            </div>
+
+            <div class="form-group">
+                <label>Phone Number</label>
+                <input type="tel" name="p_number" placeholder="+91-XXXXXXXXXX" required>
+            </div>
+
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" name="password" placeholder="Enter your Password" required>
+            </div>
+
+            <div class="form-group">
+                <label>Course</label>
+                <select name="course" required>
+                    <option value="">Select Option</option>
+                    <option value="B.TECH CSE">B.TECH CSE</option>
+                    <option value="BCA">BCA</option>
+                    <option value="ANCS">ANCS</option>
+                    <option value="B.TECH DATA SCIENCE">B.TECH DATA SCIENCE</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Gender</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="gender" value="male" required> Male</label>
+                    <label><input type="radio" name="gender" value="female"> Female</label>
+                    <label><input type="radio" name="gender" value="other"> Other</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Roll Number</label>
+                <input type="text" name="roll" placeholder="Enter your Roll Number" required>
+            </div>
+
+            <div class="form-group">
+                <label>Registration Number</label>
+                <input type="text" name="reg" placeholder="Enter your Registration Number" required>
+            </div>
+
+            <div class="form-group">
+                <label>Message</label>
+                <textarea name="message" rows="5" placeholder="Write your message..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>ID Card</label>
+                <input type="file" name="idcard" required>
+            </div>
+
+            <div class="button-group">
+                <button type="submit" class="submit-btn">Submit</button>
+                <button type="reset" class="reset-btn">Reset</button>
+            </div>
+
+        </form>
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Media Tags Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background: #3f4a6b;
+            color: white;
+        }
+        .tag {
+            color: #e91e63;
+            font-weight: bold;
+        }
+        video, audio {
+            width: 100%;
+            max-width: 500px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>HTML Media Tags</h2>
+
+<table>
+    <tr>
+        <th>Tag</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td class="tag">&lt;audio&gt;</td>
+        <td>Used to define audio content on the webpage</td>
+    </tr>
+    <tr>
+        <td class="tag">&lt;video&gt;</td>
+        <td>Used to define video content on the webpage</td>
+    </tr>
+    <tr>
+        <td class="tag">&lt;track&gt;</td>
+        <td>It defines text track (subtitle) for the audio and video</td>
+    </tr>
+    <tr>
+        <td class="tag">&lt;source&gt;</td>
+        <td>It specifies multiple resources from the media like audio, video, and pictures</td>
+    </tr>
+</table>
+
+<h3>Audio Example</h3>
+<audio controls>
+    <source src="sample.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+</audio>
+
+<h3>Video Example</h3>
+<video controls>
+    <source src="sample.mp4" type="video/mp4">
+   
+    Your browser does not support the video tag.
+</video>
+
+
+
+<!-- iframe tag -->
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/YoOd47d_izc?si=6iyaHwgfWXGVNZMx"
+    title="YouTube video player" frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+</body>
+</html>

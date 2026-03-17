@@ -1,0 +1,55 @@
+1.git installation:- https://git-scm.com/install/windows
+2.check git:- open cmd and write "git" check image-1.png
+
+stages:
+U-untracked
+A-added or staged
+C-commited
+
+Global command to set up:-
+1. git config --global user.name "name"
+2.git config --gobal user.email "email@gmail.com"
+3.git config --global core.editor "code --wait"
+4.git config --global core.autocrlf "input"
+
+To check the setup:-
+git config --global -e
+
+
+
+What matters
+------------------
+start project
+
+
+echo "# repo name " >> REDME.md
+
+frist git initialize 
+git init
+
+Adding FIles
+git add .
+
+git status check
+git status
+
+commited
+git commit -m "massage"
+
+come to main brunch
+git branch -m main
+
+access remot repo 
+git remote add origin  link(url)
+
+push final project FIles
+git push -u origin main
+
+
+clone of that project 
+git clone "link"
+
+
+
+
+

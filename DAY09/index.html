@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, 
+    initial-scale=1.0">
+    <title>css</title>
+    <link rel="stylesheet" href="style1.css">
+    <style>
+span{
+    color: brown;
+}
+
+/* tag selector */
+a{
+    border: 1px solid black; text-decoration: none; color: red;
+}
+
+.apu{
+    color: green;
+    border: 1px solid black; text-decoration: none;
+}
+
+#apu{
+    color: chartreuse;
+    border-radius: 50%;
+}
+
+/* .img{
+    height: 80px;
+    width: 80px;
+    border: 2px solid black;
+    border-radius: 50%;
+
+} */
+
+#gola{
+    height: 40px;
+    width: 40px;
+    /* border: 2px solid black; */
+    background: linear-gradient(rgb(230,13,13),rgb(231,142,9),rgb(231,118,137),rgb(66,66,231));
+    border-radius: 50%;
+    padding: 3px;
+}
+
+#gola img{
+    height: 100%;
+    width: 100%;
+    border-radius: 50%;
+
+}
+
+
+    </style>
+
+</head>
+<body>
+    <!-- we have three types to intregate the css into the html file  -->
+     <!-- 1.inline css
+     2.external css
+     3.internal css -->
+    <!-- tag:-markup entity :- structure -->
+     <!-- semantic tag -->
+<!-- inline css -->
+     <h1 style="color: blue;">hello world</h1>
+
+     <a  href="https://script-lab.org/" class="apu">Script-lab</a>
+     <a  href="https://google.com/" id="apu">Google</a>
+     <a  href="https://facebook.com/" class="apu">Facebook</a>
+<br>
+<br>
+
+<div id="gola">
+    <img src="web1.png" alt="logo"  >
+</div>
+<!-- <img src="web1.png" alt="logo"  class="img"> -->
+     
+<!-- external css -->
+ <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Officia optio fugiat tempore ipsum maiores nemo in perspiciatis nesciunt est sapiente eaque quae dolorum ab laborum, iste ullam odit illum! Harum optio laborum delectus illo praesentium.</p>
+     
+ <!-- internal css -->
+ 
+      <!-- Non semantic tag -->
+
+      <span>Apurba Sarkar</span>
+
+
+<details>
+    <summary>this is the summary..</summary>
+    <p>about the section</p>
+</details>
+
+<!-- right to left -->
+  <!-- This tag is deprecated from html5-->
+<marquee >Apurba Sarkar</marquee>
+
+</body>
+</html>

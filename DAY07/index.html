@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn CSS - Free Tutorial</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #2d5366 0%, #1a3344 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Header */
+        header {
+            background-color: #1a2332;
+            padding: 1rem 2rem;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            color: white;
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        .user-info {
+            color: #aaa;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        /* Main Content */
+        main {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 1400px;
+            width: 100%;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        /* Left Side - Text Content */
+        .content {
+            color: white;
+        }
+
+        .css-badge {
+            display: inline-block;
+            background-color: rgba(0, 0, 0, 0.3);
+            color: white;
+            padding: 0.5rem 1.5rem;
+            border-radius: 25px;
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+            margin-bottom: 2rem;
+        }
+
+        h1 {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .learn-text {
+            color: white;
+        }
+
+        .css-text {
+            color: #ff4444;
+        }
+
+        .subtitle {
+            font-size: 1.3rem;
+            color: #ddd;
+            margin-bottom: 2rem;
+        }
+
+        /* Right Side - CSS3 Logo */
+        .logo-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .css3-logo {
+            width: 100%;
+            max-width: 450px;
+            height: auto;
+            filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.4));
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0f1825;
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+            font-size: 1.2rem;
+            letter-spacing: 1px;
+            height: auto;
+            
+        }
+
+        /* Tablet Styles */
+        @media (max-width: 1024px) {
+            .container {
+                gap: 3rem;
+            }
+
+            h1 {
+                font-size: 3rem;
+            }
+
+            .subtitle {
+                font-size: 1.1rem;
+            }
+
+            .css3-logo {
+                max-width: 350px;
+            }
+        }
+
+        /* Mobile Styles */
+        @media (max-width: 768px) {
+            header {
+                padding: 1rem;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+
+            .container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+                text-align: center;
+            }
+
+            .content {
+                order: 2;
+            }
+
+            .logo-container {
+                order: 1;
+            }
+
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            .subtitle {
+                font-size: 1rem;
+            }
+
+            .css3-logo {
+                max-width: 300px;
+            }
+
+            .css-badge {
+                font-size: 0.8rem;
+                padding: 0.4rem 1.2rem;
+            }
+
+            footer {
+                font-size: 1rem;
+                padding: 1rem;
+            }
+        }
+
+        /* Small Mobile Styles */
+        @media (max-width: 480px) {
+            main {
+                padding: 1rem;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            .subtitle {
+                font-size: 0.9rem;
+            }
+
+            .css3-logo {
+                max-width: 250px;
+            }
+
+            .css-badge {
+                font-size: 0.7rem;
+                padding: 0.3rem 1rem;
+                margin-bottom: 1.5rem;
+            }
+        }
+
+        /* Extra Small Screens */
+        @media (max-width: 360px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            .subtitle {
+                font-size: 0.85rem;
+            }
+
+            .css3-logo {
+                max-width: 200px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">Home</div>
+            <div class="user-info">Guest</div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="content">
+                <div class="css-badge">CSS</div>
+                <h1>
+                    <span class="learn-text">Learn</span>
+                    <span class="css-text">&lt;CSS/&gt;</span>
+                </h1>
+                <p class="subtitle">This is a free CSS tutorial.</p>
+            </div>
+
+            <div class="logo-container">
+                <img src="1111.jpg"
+                    alt="CSS3 Logo" class="css3-logo">
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        Apurba Sarkar ♥ &copy; 2026. All rights reserved.
+        <br>
+
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3679.169387450529!2d88.3932583095472!3d22.7590942792732!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f899aa114efb0f%3A0xf345029031347802!2sSwami%20Vivekananda%20University!5e0!3m2!1sen!2sin!4v1772705847975!5m2!1sen!2sin"
+            width="200" height="200" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </footer>
+</body>
+
+</html>
